@@ -1,0 +1,28 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    margin-top: 200px;
+    background-image: url("background.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+div {
+    background: lightgray;
+    padding: 20px;
+    width: 400px;
+    margin: auto;
+    border-radius: 10px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 50px;
+}
+
+#quote, #autor {
+    transition: opacity 0.5s, transform 0.5s;
+}
